@@ -334,7 +334,7 @@ This project is licensed under the MIT License.
 
 ## 👥 Team
 
-- **Shubh Jadhav** - Lead Developer
+- **Samarth Londhe** - Lead Developer
 
 ## 🙏 Acknowledgments
 
